@@ -12,7 +12,10 @@ Construo projetos web e de dados unindo a visão de negócio das vendas com cód
 - OrbitBird Rescue System e Challenge Care Plus estão no portfólio.
 
 ## Stack
-HTML · CSS · JavaScript · Python · Jupyter · Git/GitHub
+
+![HTML, CSS, JavaScript, React, Python, Java, Three.js, Git e GitHub](https://skillicons.dev/icons?i=html,css,js,react,python,java,threejs,git,github)
+
+HTML · CSS · JavaScript · React · Python · Java · Three.js · Jupyter · Git/GitHub
 
 📍 Guarulhos/SP · Inglês avançado (C1)
 *Software Engineering student at FIAP · B2B IT sales · English C1*
